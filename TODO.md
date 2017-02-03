@@ -2,7 +2,7 @@ Check here to see what is being worked on: https://github.com/Palm-Studios/sh3re
 
 The lists are in no particular order.
 
-=== Features ===
+### Features
 
 * get a window
 	* SDL
@@ -19,7 +19,7 @@ The lists are in no particular order.
 * game entity system
 	* ECS?
 
-=== Cleanups ===
+### Cleanups
 
 * namespacing
 	* some older code does not use namespaces yet
