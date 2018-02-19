@@ -1,6 +1,19 @@
 ![SILENT HILL 3: Redux Logo](https://s22.postimg.org/cip87pbyp/sh3r_logo.png)
 
-SILENT HILL 3: Redux is a recreation of SILENT HILL 3 in C++11 and OpenGL.
+SILENT HILL 3: Redux is an open source Recreation of the SILENT HILL 3 engine in modern OpenGL and C++.
 
 #### HOW TO
 [Building](Building)
+
+
+#### File formats
+[.ded](.ded)
+[.uni](.uni)
+[.cld](.cld)
+[.map](.map)
+[.ca1](.ca1)
+[.lgt](.lgt)
+[.cam](.cam)
+[.anm](.anm)
+[.tex](.tex)
+[.tbn2](.tbn2)
