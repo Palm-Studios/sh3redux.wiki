@@ -8,7 +8,7 @@
 
 ### File Formats
 
-* [.ded]()
+* [.ded](https://github.com/Palm-Studios/sh3redux/wiki/.ded-File-Format)
 
 * [.uni]()
 
