@@ -3,6 +3,7 @@
 * [Building](https://github.com/Palm-Studios/sh3redux/wiki/Building)
 
 **File Formats**
+
 [.ded]()
 
 [.uni]()
@@ -23,6 +24,6 @@
 
 [.tbn2]()
 
-[.lv] ()
+[.lv]()
 
-[.lgt]
+[.lgt]()
