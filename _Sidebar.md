@@ -2,6 +2,8 @@
 
 * [Building](https://github.com/Palm-Studios/sh3redux/wiki/Building)
 
+* [TODO](https://github.com/Palm-Studios/sh3redux/wiki/TODO)
+
 **File Formats**
 
 [.ded]()
