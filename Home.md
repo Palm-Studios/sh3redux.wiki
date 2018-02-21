@@ -7,22 +7,22 @@ SILENT HILL 3: Redux is an open source Recreation of the SILENT HILL 3 engine in
 
 
 #### File formats
-[.ded](.ded)
+* [.ded](https://github.com/Palm-Studios/sh3redux/wiki/.ded-File-Format)
 
-[.uni](.uni)
+* [.uni](.uni)
 
-[.cld](.cld)
+* [.cld](.cld)
 
-[.map](.map)
+* [.map](.map)
 
-[.ca1](.ca1)
+* [.ca1](.ca1)
 
-[.lgt](.lgt)
+* [.lgt](.lgt)
 
-[.cam](.cam)
+* [.cam](.cam)
 
-[.anm](.anm)
+* [.anm](.anm)
 
-[.tex](.tex)
+* [.tex](.tex)
 
-[.tbn2](.tbn2)
+* [.tbn2](.tbn2)
