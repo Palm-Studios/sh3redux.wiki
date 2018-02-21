@@ -3,7 +3,7 @@
 SILENT HILL 3: Redux is an open source Recreation of the SILENT HILL 3 engine in modern OpenGL and C++.
 
 #### HOW TO
-[Building](Building)
+* [Building](Building)
 
 
 #### File formats
