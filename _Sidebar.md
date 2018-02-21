@@ -1,31 +1,33 @@
-**Developer Info**
+# Developer Info**
+
+### Build Info
 
 * [Building](https://github.com/Palm-Studios/sh3redux/wiki/Building)
 
 * [TODO](https://github.com/Palm-Studios/sh3redux/wiki/TODO)
 
-**File Formats**
+### File Formats
 
-[.ded]()
+* [.ded]()
 
-[.uni]()
+* [.uni]()
 
-[.cld]()
+* [.cld]()
 
-[.map]()
+* [.map]()
 
-[.ca1]()
+* [.ca1]()
 
-[.lgt]()
+* [.lgt]()
 
-[.cam]()
+* [.cam]()
 
-[.anm]()
+* [.anm]()
 
-[.tex]()
+* [.tex]()
 
-[.tbn2]()
+* [.tbn2]()
 
-[.lv]()
+* [.lv]()
 
-[.lgt]()
+* [.lgt]()
