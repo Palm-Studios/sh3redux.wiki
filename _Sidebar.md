@@ -34,4 +34,4 @@
 
 * [.kg]()
 
-* [.kg2]()
+* [.kg2](https://github.com/Palm-Studios/sh3redux/wiki/.kg2-File-Format)
