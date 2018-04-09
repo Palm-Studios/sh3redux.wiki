@@ -6,10 +6,10 @@ Firstly, you must gather the required dependencies to build SILENT HILL 3: Redux
 
 1. SDL2
 2. GLEW
-3. FTGL and Freetype
-4. zlib
+3. zlib
+4. cmake (to generate build files)
 
-These can either be installed in a default location (Linux and cmake) or copied to the local directory (Windows and Code::Blocks). If installed locally, they must be put into /lib/i686 and /lib/x86_64. The .gitignore will insure they are not pushed to the repository. This goes for the /include/ directories as well.
+These can either be installed in a default location (Linux and cmake) or copied to a library directory (preferably in your root drive on Windows). If you are on Windows, run build.bat and follow the prompts, then run cmake, then make. The project, tools and tests should then be built. 
 
 The dlls for these libraries must then be copied into the appropriate /bin/ folder. 
 
